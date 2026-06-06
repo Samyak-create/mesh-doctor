@@ -1,0 +1,58 @@
+{
+    "mesh_statistics": {
+        "vertex_count": 36,
+        "triangle_count": 12,
+        "bounding_box_min": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "bounding_box_max": [
+            1.0,
+            1.0,
+            1.0
+        ],
+        "surface_area": 5.5,
+        "volume": null,
+        "is_watertight": false
+    },
+    "defect_statistics": {
+        "boundary_edges": 4,
+        "non_manifold_edges": 1,
+        "degenerate_triangles": 1,
+        "duplicate_vertex_clusters": 8,
+        "inconsistent_normal_pairs": 3
+    },
+    "repair_statistics": {
+        "duplicate_vertices_merged": 28,
+        "degenerate_faces_removed": 1,
+        "flipped_faces_count": 1,
+        "vertices_before": 36,
+        "vertices_after": 8,
+        "faces_before": 12,
+        "faces_after": 11
+    },
+    "simplification_statistics": [
+        {
+            "target_percentage": 0.75,
+            "target_triangle_count": 8,
+            "actual_triangle_count": 8,
+            "hausdorff_distance": 0.5272368643155888,
+            "is_watertight": true
+        },
+        {
+            "target_percentage": 0.5,
+            "target_triangle_count": 6,
+            "actual_triangle_count": 4,
+            "hausdorff_distance": 0.7226874410334464,
+            "is_watertight": false
+        },
+        {
+            "target_percentage": 0.25,
+            "target_triangle_count": 3,
+            "actual_triangle_count": 2,
+            "hausdorff_distance": 0.7478216696777602,
+            "is_watertight": true
+        }
+    ]
+}
